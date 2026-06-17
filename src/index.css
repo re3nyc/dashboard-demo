@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #121212;
+}
+
+.appContainer {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: space-between;
+  color: #E0E0E0;
+  font-family: Google Sans, sans-serif;
+  padding: 20px;
+}
+
+.moduleContainer {
+  border: 1px solid rgba(255, 255, 255, 0.193);
+  border-radius: 15px;
+  padding: 20px;
+  flex: 1;
+  min-width: calc(33.333% - 20px);
+  min-height: 17.5vh;
+  display: grid;
+  gap: 15px;
+  padding-bottom: 30px;
+  padding-right: 50px;
+  box-sizing: border-box;
+}
+
+.moduleTitle {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.moduleDescription {
+  grid-column: 1 / -1;
+  grid-row: 2;
+}
+
+.moduleIcon {
+  grid-column: 2;
+  grid-row: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+
+}
+
+.header {
+  color: #E0E0E0;
+  font-family: Google Sans, sans-serif;
+  text-align: center;
+}
+
+.popup {
+  background-color: #121212;
+  border: 1px solid rgba(255, 255, 255, 0.193);
+  border-radius: 15px;
+  padding: 20px;
+  padding-bottom: 30px;
+  padding-right: 50px;
+  color: #E0E0E0;
+  font-family: Google Sans, sans-serif;
+  text-align: center;
+  position: fixed;
+  top: 15%;
+  left: 25%;
+  width: 50%;
+  height: 50%;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.popupButton {
+  background-color: #121212;
+  border: 1px solid rgba(255, 255, 255, 0.193);
+  border-radius: 15px;
+  color: #E0E0E0;
+  padding: 10px;
+  padding-left: 10%;
+  padding-right: 10%;
+  size: 10%;
+}
